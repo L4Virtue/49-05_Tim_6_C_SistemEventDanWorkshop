@@ -10,7 +10,7 @@
 </head>
 <body>
 
-    <nav class="navbar navbar-dark bg-dark mb-4">
+    <nav class="navbar navbar-dark bg-primary mb-4">
         <div class="container">
 
             <a class="navbar-brand" href="{{ route('tiket.daftar') }}">
@@ -46,7 +46,7 @@
 
     <div class="container">
 
-        <h2 class="mb-3">Daftar Kategori Tiket</h2>
+        <h2 class="mb-3 text-primary">Daftar Kategori Tiket</h2>
 
         @if (session('success'))
             <div class="alert alert-success">
